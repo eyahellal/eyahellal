@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Eya 👋
+Full-Stack Software Engineer · Tunis, Tunisia
 
-<!--
-**eyahellal/eyahellal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build production-grade web applications — from real-time 
+systems to AI-integrated platforms. Currently studying 
+Computer Science Engineering at ESPRIT.
 
-Here are some ideas to get you started:
+**Stack I work with:**
+React · Spring Boot · Java · PostgreSQL · WebSockets · Firebase
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently exploring:** Docker · Agentic AI · Cloud deployment
+
+📫 eyahellal8@gmail.com · linkedin.com/in/eya-hellal
